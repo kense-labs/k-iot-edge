@@ -1,0 +1,8 @@
+{
+  "scope": "边缘本地规则滞回求值器，带死区迟滞防抖 (threshold + deadband 触发、threshold - deadband 复位)，拒绝负死区。",
+  "domain": "死区配置、先前激活态与当前读数共 16 组边缘规则滞回求值验证。",
+  "mutant": [
+    "        triggered = reading >= threshold - deadband;",
+    "        triggered = reading >= threshold;"
+  ]
+}
