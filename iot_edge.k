@@ -1,7 +1,7 @@
 namespace iot_edge;
 
 import std;
-import .internal.core;
+import .internal.iot_edge_core;
 
 struct RuleVerdict {
     ok:        bool = false,
@@ -15,7 +15,7 @@ fn edge_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn evaluate(reading: i64, threshold: i64, deadband: i64, was_triggered: bool) -> RuleVerdict {
-    if !core::valid_deadband(deadband) {
+    if !iot_edge_core::valid_deadband(deadband) {
         return RuleVerdict { ok: false, rc: 1, .. };
     }
     var triggered = false;

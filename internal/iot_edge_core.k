@@ -1,4 +1,4 @@
-namespace core;
+namespace iot_edge_core;
 
 import std;
 
