@@ -1,6 +1,6 @@
 # k-iot-edge
 
-K1879 · 本地规则求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1879 · 本地规则求值 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 边缘本地规则滞回求值器，带死区迟滞防抖 (threshold + deadband 触发、threshold - deadband 复位)，拒绝负死区。
 
@@ -11,7 +11,7 @@ K1879 · 本地规则求值 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_edge;`：
 
 ```sh
-k add kense-labs/k-iot-edge --version "^0.1.0"
+k add kense-labs/k-iot-edge --version "^0.1.1"
 k lock
 k audit
 ```
