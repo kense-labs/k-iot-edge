@@ -9,12 +9,12 @@ struct RuleVerdict {
     triggered: bool = false,
 }
 
-fn edge_diagnostic(rc: i64) -> const u8[:] {
+inline fn edge_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid_hysteresis_deadband";
 }
 
-fn evaluate(reading: i64, threshold: i64, deadband: i64, was_triggered: bool) -> RuleVerdict {
+inline fn evaluate(reading: i64, threshold: i64, deadband: i64, was_triggered: bool) -> RuleVerdict {
     if !iot_edge_core::valid_deadband(deadband) {
         return RuleVerdict { ok: false, rc: 1, .. };
     }
